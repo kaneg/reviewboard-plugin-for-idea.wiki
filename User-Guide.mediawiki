@@ -1,0 +1,15 @@
+= Installation =
+
+Download the plugin in 'Downloads' page, then install the plugin jar file in *Plugins* of IDEA/Pycharm.
+
+= Configuration =
+Set the review board server URL, username and password in *Review Board* of Project settings.
+[[https://reviewboard-plugin-for-idea.googlecode.com/git/doc/config.png]]
+
+= Usage =
+
+ * Right click files/change list in *Changes*, choose *PostReview* in popup menu
+[[https://reviewboard-plugin-for-idea.googlecode.com/git/doc/popup.png]]
+ * In *Post View* dialog, fill what you need to post, Click *Post* to post the review board
+[[https://reviewboard-plugin-for-idea.googlecode.com/git/doc/dialog.png]]
+ * The plugin's work has been done so far. Then you can modify/publish the request in web site.
